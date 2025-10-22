@@ -2,3 +2,5 @@
   "name": "multi-source-doc-qa",
   "version": "1.0.0",
   "type": "module",
+  "description": "Question answering across local files, web pages, JSON and CSV with so...",
+  "main": "src/cli.js",
