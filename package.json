@@ -7,3 +7,9 @@
   "scripts": {
     "start": "node src/cli.js",
     "test": "node --test",
+    "demo": "echo \"DEMO: run start\""
+  },
+  "bin": {
+    "multi_source_doc_qa": "./bin/cli.js"
+  },
+  "engines": {
