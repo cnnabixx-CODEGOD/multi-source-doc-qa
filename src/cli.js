@@ -3,3 +3,7 @@ import { runCli } from './cli.js';
 const P_NAME = 'multi-source-doc-qa';
 const P_SHORT = 'multi source doc qa';
 const P_DESC = 'Question answering across local files, web pages, JSON and CSV with source-aware ranking and citations';
+
+export async function runCli(args) {
+  const program = args[0];
+  switch (program) {
