@@ -42,3 +42,5 @@ Commands:
 }
 
 function runDemo() {
+  console.log(`MultiSourceDocQa. Welcome to multi source doc qa! This is a minimal demo. Run npm start for the real CLI.`);
+}
